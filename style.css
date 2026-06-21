@@ -1,0 +1,23 @@
+body {
+  background-color: #EAF4FF;
+  height:100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container{
+  margin:1rem;
+  height: 592px;;
+  width:592px;
+  background-color:#BFDFFF;
+  display:flex;
+  flex-wrap:wrap;
+  border:1px solid  #3d566b; 
+}
+
+.container div {
+  height:35px;
+  width:35px; 
+  border:1px solid  #3d566b;
+}
