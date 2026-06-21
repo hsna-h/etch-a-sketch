@@ -1,6 +1,6 @@
 body {
   background-color: #EAF4FF;
-  height:100vh;
+  /**height:100vh;**/
   display: flex;
   justify-content: center;
   align-items: center;
@@ -8,17 +8,31 @@ body {
 
 .container{
   margin:1rem;
-  height: 592px;;
-  width:592px;
   background-color:#BFDFFF;
   display:flex;
   flex-wrap:wrap;
-  border:1px solid  #3d566b; 
+  height:592px;
+  width:592px;
+  /**border:1px solid  #3d566b; **/
 }
 
 
-.container div {
-  height:35px;
-  width:35px; 
+.container div { 
   border:1px solid  #3d566b;
+  box-sizing:border-box;
+}
+
+.start {
+  padding:0.7rem;
+  background-color:#286699;
+  color:#ffffff;
+  border:1px solid #286699;
+  border-radius: 10px;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  font-weight:500;
+}
+
+.start:hover {
+  opacity:0.9;
 }
